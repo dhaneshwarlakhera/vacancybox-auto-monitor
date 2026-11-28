@@ -59,10 +59,8 @@ def format_message(post: dict, is_update: bool) -> str:
     lines.append(f"🔗 Check Details & Apply: {link}")
     lines.append("")
     lines.append("📲 Telegram: https://t.me/vacancybox_in")
-    lines.append("📲 Telegram: https://t.me/vacancybox_in")
     lines.append("💬 WhatsApp Channel: https://whatsapp.com/channel/0029VbEuAC9BKfhwn6tvE213")
     lines.append("📸 Instagram: https://www.instagram.com/vacancybox_in")
-    return "\n".join(lines)
     return "\n".join(lines)
 
 
