@@ -32,7 +32,7 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           TELEGRAM_ADMIN_CHAT_ID: ${{ secrets.TELEGRAM_ADMIN_CHAT_ID }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python monitor.py
+        run: python -u monitor.py
 
       - name: Save updated seen notices
         run: |
@@ -40,4 +40,5 @@ jobs:
           git config user.email "bot@vacancybox.in"
           git add seen_notices.json
           git diff --staged --quiet || git commit -m "Update seen notices"
+          git pull --rebase --autostash origin main
           git push
