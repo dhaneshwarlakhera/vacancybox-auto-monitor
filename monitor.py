@@ -650,7 +650,7 @@ def send_telegram_message(text: str) -> bool:
         print(f"[WARN] Telegram API error ({resp.status_code}): {resp.text}")
         return False
     except Exception as exc:
-        print(f"[WARN] Telegram send failed: {exc}")
+        print(f"[WARN] Telegram send failed: {type(exc).__name__}")
         return False
 
 
