@@ -68,15 +68,19 @@ def send_telegram(text: str) -> bool:
     if not TG_TOKEN:
         print("[ERR] TELEGRAM_BOT_TOKEN secret missing.")
         return False
-    r = requests.post(
-        f"https://api.telegram.org/bot{TG_TOKEN}/sendMessage",
-        json={
-            "chat_id": TG_CHANNEL,
-            "text": text,
-            "disable_web_page_preview": False,
-        },
-        timeout=20,
-    )
+    try:
+        r = requests.post(
+            f"https://api.telegram.org/bot{TG_TOKEN}/sendMessage",
+            json={
+                "chat_id": TG_CHANNEL,
+                "text": text,
+                "disable_web_page_preview": False,
+            },
+            timeout=20,
+        )
+    except Exception as exc:
+        print(f"[ERR] Telegram send failed: {type(exc).__name__}")
+        return False
     if r.status_code == 200:
         print(f"[SENT] Posted to {TG_CHANNEL}")
         return True
