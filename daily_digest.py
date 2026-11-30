@@ -14,7 +14,17 @@ import requests
 from bs4 import BeautifulSoup
 
 WP_URL = os.getenv("WP_URL", "https://vacancybox.in").rstrip("/")
-TELEGRAM_BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "").strip()
+_digest_bot_token = os.environ.get("TELEGRAM_DIGEST_BOT_TOKEN", "").strip()
+_fallback_bot_token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
+if _digest_bot_token:
+    TELEGRAM_BOT_TOKEN = _digest_bot_token
+    print("[INFO] Using dedicated TELEGRAM_DIGEST_BOT_TOKEN")
+elif _fallback_bot_token:
+    TELEGRAM_BOT_TOKEN = _fallback_bot_token
+    print("[INFO] TELEGRAM_DIGEST_BOT_TOKEN not set; using fallback TELEGRAM_BOT_TOKEN")
+else:
+    TELEGRAM_BOT_TOKEN = ""
+    print("[WARN] Neither TELEGRAM_DIGEST_BOT_TOKEN nor TELEGRAM_BOT_TOKEN is set")
 TELEGRAM_ADMIN_CHAT_ID = os.getenv("TELEGRAM_ADMIN_CHAT_ID", "").strip()
 
 IST = timezone(timedelta(hours=5, minutes=30))
