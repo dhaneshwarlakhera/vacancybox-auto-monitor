@@ -1092,7 +1092,7 @@ def main() -> int:
         for notice, post, update_type, reason in matched_updates:
             if delegate_updates:
                 print(f"[Agent1 Guard] Matched existing WP post #{post.get('id')} ({post.get('title', '')[:60]}) — delegated to Agent 6 ({reason})")
-                 continue
+                continue
             ai_data = None
             if GEMINI_API_KEY and ai_calls_used < MAX_AI_EXTRACTIONS_PER_RUN:
                  ai_data, _ = enrich_notice(notice)
