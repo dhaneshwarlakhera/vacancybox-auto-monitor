@@ -865,14 +865,14 @@ def match_existing_post(
                 reason = f"Advt/Code match: {', '.join(sorted(shared_tokens))}"
                 return post, update_type, reason
         post_advt_canon = canonical_advt_no(post.get("advt_no", ""))
-           if len(post_advt_canon) >= 5 and post_advt_canon in notice_canon:
-              reason = f"Canonical Advt. No. match ({post.get('advt_no', '')})"
-               return post, update_type, reason 
+        if len(post_advt_canon) >= 5 and post_advt_canon in notice_canon:
+          reason = f"Canonical Advt. No. match ({post.get('advt_no', '')})"
+            return post, update_type, reason 
         if notice_domain and notice_domain in post["domains"] and is_explicit_update:
             overlap = notice_keywords & post["keywords"]
             if len(overlap) >= 2:
                 reason = f"Official domain + keywords ({', '.join(sorted(list(overlap))[:3])})"
-                   return post, update_type, reason
+                return post, update_type, reason
 
     return None
 
