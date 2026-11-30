@@ -703,9 +703,9 @@ def enrich_notice(notice: dict[str, str]) -> tuple[dict[str, Any] | None, dict[s
 
 def canonical_advt_no(raw: str) -> str:
   s = html.unescape(str(raw or "")).strip()
-s = re.sub(r"\(\s*dated[^)]*\)", "", s, flags=re.IGNORECASE).strip()
-s = re.sub(r"^(advt\.?\s*no\.?\s*[:\-]?\s*)", "", s, flags=re.IGNORECASE).strip()
-return re.sub(r"[^a-z0-9]+", "", s.lower())
+    s = re.sub(r"\(\s*dated[^)]*\)", "", s, flags=re.IGNORECASE).strip()
+    s = re.sub(r"^(advt\.?\s*no\.?\s*[:\-]?\s*)", "", s, flags=re.IGNORECASE).strip()
+    return re.sub(r"[^a-z0-9]+", "", s.lower())
 
 def is_duplicate_wp_post(
     notice: dict[str, str],
