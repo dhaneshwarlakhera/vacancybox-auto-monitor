@@ -867,7 +867,7 @@ def match_existing_post(
         post_advt_canon = canonical_advt_no(post.get("advt_no", ""))
         if len(post_advt_canon) >= 5 and post_advt_canon in notice_canon:
           reason = f"Canonical Advt. No. match ({post.get('advt_no', '')})"
-            return post, update_type, reason 
+          return post, update_type, reason 
         if notice_domain and notice_domain in post["domains"] and is_explicit_update:
             overlap = notice_keywords & post["keywords"]
             if len(overlap) >= 2:
