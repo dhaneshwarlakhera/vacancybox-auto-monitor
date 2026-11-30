@@ -701,6 +701,11 @@ def enrich_notice(notice: dict[str, str]) -> tuple[dict[str, Any] | None, dict[s
     time.sleep(0.5)
     return details, doc_info
 
+def canonical_advt_no(raw: str) -> str:
+  s = html.unescape(str(raw or "")).strip()
+s = re.sub(r"\(\s*dated[^)]*\)", "", s, flags=re.IGNORECASE).strip()
+s = re.sub(r"^(advt\.?\s*no\.?\s*[:\-]?\s*)", "", s, flags=re.IGNORECASE).strip()
+return re.sub(r"[^a-z0-9]+", "", s.lower())
 
 def is_duplicate_wp_post(
     notice: dict[str, str],
@@ -711,7 +716,7 @@ def is_duplicate_wp_post(
     ai_advt = normalize_text(str(ai_data.get("advt_no", ""))).lower()
     if ai_advt in ("", "n/a", "none"):
         ai_advt = ""
-
+    ai_advt_canon = canonical_advt_no(ai_advt)
     draft_title = ""
     if isinstance(ai_data.get("wp_draft"), dict):
         draft_title = str(ai_data["wp_draft"].get("post_title", ""))
@@ -721,7 +726,7 @@ def is_duplicate_wp_post(
         post_pdf_norm = unquote(post.get("pdf_url", "")).strip().lower()
         if post_pdf_norm and post_pdf_norm == notice_pdf_norm:
             return post
-        if ai_advt and post.get("advt_no", "").lower() == ai_advt:
+        if (ai_advt and post.get("advt_no", "").lower() == ai_advt) or (len(ai_advt_canon) >= 5 and canonical_advt_no(post.get("advt_no", "")) == ai_advt_canon):
             if notice["domain"] in post["domains"] or len(cand_keywords & post["keywords"]) >= 2:
                 return post
         if notice["domain"] and notice["domain"] in post["domains"]:
@@ -848,7 +853,7 @@ def match_existing_post(
     notice_keywords = extract_title_keywords(notice["title"])
     notice_domain = notice["domain"]
     update_type = classify_update_type(notice["title"], notice["url"])
-
+    notice_canon = re.sub(r"[^a-z0-9]+", "", unquote(notice_text).lower())
     is_explicit_update = update_type not in ("📢 POST UPDATE", "🔥 NEW VACANCY / RECRUITMENT")
 
     for post in live_posts:
@@ -859,7 +864,10 @@ def match_existing_post(
             if notice_domain in post["domains"] or (notice_keywords & post["keywords"]):
                 reason = f"Advt/Code match: {', '.join(sorted(shared_tokens))}"
                 return post, update_type, reason
-
+        post_advt_canon = canonical_advt_no(post.get("advt_no", ""))
+             if len(post_advt_canon) >= 5 and post_advt_canon in notice_canon:
+              reason = f"Canonical Advt. No. match ({post.get('advt_no', '')})"
+            return post, update_type, reason 
         if notice_domain and notice_domain in post["domains"] and is_explicit_update:
             overlap = notice_keywords & post["keywords"]
             if len(overlap) >= 2:
@@ -1080,9 +1088,12 @@ def main() -> int:
         ai_filtered_out = 0
         expired_skipped = 0
         drafts_created = 0
-
+        delegate_updates = os.environ.get("DELEGATE_POST_UPDATES_TO_AGENT6", "true").strip().lower() in ("1", "true", "yes", "on")
         for notice, post, update_type, reason in matched_updates:
-            ai_data = None
+            if delegate_updates:
+                print(f"[Agent1 Guard] Matched existing WP post #{post.get('id')} ({post.get('title', '')[:60]}) — delegated to Agent 6 ({reason})")
+                continue
+              ai_data = None
             if GEMINI_API_KEY and ai_calls_used < MAX_AI_EXTRACTIONS_PER_RUN:
                 ai_data, _ = enrich_notice(notice)
                 ai_calls_used += 1
