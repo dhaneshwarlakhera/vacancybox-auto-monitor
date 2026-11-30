@@ -1097,9 +1097,9 @@ def main() -> int:
             if GEMINI_API_KEY and ai_calls_used < MAX_AI_EXTRACTIONS_PER_RUN:
                  ai_data, _ = enrich_notice(notice)
                  ai_calls_used += 1
-             msg = format_post_update_alert(notice, post, update_type, reason, ai_data)
-             send_telegram_message(msg)
-             time.sleep(0.5)
+            msg = format_post_update_alert(notice, post, update_type, reason, ai_data)
+            send_telegram_message(msg)
+            time.sleep(0.5)
 
         cards: list[str] = []
         card_idx = 0
