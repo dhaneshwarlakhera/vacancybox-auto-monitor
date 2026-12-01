@@ -752,6 +752,18 @@
 {"id": "mahagenco", "name": "MAHAGENCO (Maharashtra State Power Generation)", "url": "https://www.mahagenco.in/career-advertisement", "official_site": "https://www.mahagenco.in/", "default_category_id": 2},
 {"id": "wbsedcl", "name": "WBSEDCL (West Bengal State Electricity Distribution)", "url": "https://www.wbsedcl.in/irj/go/km/docs/internet/new_website/careers.html", "official_site": "https://www.wbsedcl.in/", "default_category_id": 2},
 {"id": "wbsetcl", "name": "WBSETCL (West Bengal State Electricity Transmission)", "url": "https://www.wbsetcl.in/career.php", "official_site": "https://www.wbsetcl.in/", "default_category_id": 2},
-{"id": "gsecl", "name": "GSECL (Gujarat State Electricity Corporation)", "url": "http://www.gsecl.in/", "official_site": "http://www.gsecl.in/", "default_category_id": 2}
+{"id": "gsecl", "name": "GSECL (Gujarat State Electricity Corporation)", "url": "http://www.gsecl.in/", "official_site": "http://www.gsecl.in/", "default_category_id": 2},
+  {"id": "iaf_agniveervayu", "name": "Indian Air Force Agniveervayu (CASB)", "url": "http://iafrecruitment.edcil.co.in/agniveervayu/", "official_site": "https://careerairforce.gov.in/", "default_category_id": 2},
+  {"id": "iaf_career", "name": "Indian Air Force Career Portal", "url": "https://careerairforce.gov.in/", "official_site": "https://careerairforce.gov.in/", "default_category_id": 2},
+  {"id": "mes_india", "name": "Military Engineer Services (MES)", "url": "https://www.mesgovonline.com/", "official_site": "https://www.mesgovonline.com/", "default_category_id": 2},
+  {"id": "bro_india", "name": "Border Roads Organisation (BRO)", "url": "https://www.bro.gov.in/", "official_site": "https://www.bro.gov.in/", "default_category_id": 2},
+  {"id": "irdai", "name": "IRDAI (Insurance Regulatory & Development Authority)", "url": "https://www.irdai.gov.in/", "official_site": "https://www.irdai.gov.in/", "default_category_id": 2},
+  {"id": "pfrda", "name": "PFRDA (Pension Fund Regulatory & Development Authority)", "url": "https://www.pfrda.org.in/", "official_site": "https://www.pfrda.org.in/", "default_category_id": 2},
+  {"id": "uidai", "name": "UIDAI (Unique Identification Authority of India)", "url": "https://uidai.gov.in/en", "official_site": "https://uidai.gov.in/", "default_category_id": 2},
+  {"id": "cag_india", "name": "CAG (Comptroller and Auditor General of India)", "url": "https://cag.gov.in/en/recruitment-notices", "official_site": "https://www.cag.gov.in/", "default_category_id": 2},
+  {"id": "niti_aayog", "name": "NITI Aayog Recruitment / Vacancy Circulars", "url": "https://www.niti.gov.in/work-niti/vacancy-circular", "official_site": "https://niti.gov.in/", "default_category_id": 2},
+  {"id": "trai_india", "name": "TRAI (Telecom Regulatory Authority of India)", "url": "https://www.trai.gov.in/vacancies", "official_site": "https://www.trai.gov.in/", "default_category_id": 2},
+  {"id": "lok_sabha", "name": "Lok Sabha Secretariat Recruitment (Digital Sansad)", "url": "https://sansad.in/ls/recruitment", "official_site": "https://sansad.in/ls", "default_category_id": 2},
+  {"id": "rajya_sabha", "name": "Rajya Sabha Secretariat Recruitment (Digital Sansad)", "url": "https://sansad.in/rs/secretariat/advertisements", "official_site": "https://sansad.in/rs", "default_category_id": 2}
 
 ]
