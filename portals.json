@@ -719,5 +719,5 @@
 {"name": "NCS|Gov Job Vacancies- Links to Recruitment Portals of various Ministries", "official_site": "https://ncs.gov.in/", "url": "https://www.ncs.gov.in/pages/govt-job-vacancies.aspx", "verification": "official_search_listing", "id": "extra_ncs_gov_in", "default_category_id": 2},
 {"name": "Recruitment, Steel Ministry", "official_site": "https://steel.gov.in/", "url": "https://steel.gov.in/vacancy-new", "verification": "official_search_listing", "id": "extra_steel_gov_in", "default_category_id": 2},
 {"name": "Recruitment | Salem District, Government of Tamil Nadu | India", "official_site": "https://salem.nic.in/", "url": "https://salem.nic.in/notice_category/recruitment/", "verification": "official_search_listing", "id": "extra_salem_nic_in", "default_category_id": 2}
-}
+
 ]
