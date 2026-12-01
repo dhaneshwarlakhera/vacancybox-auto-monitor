@@ -2,11 +2,14 @@ name: Vacancy Box Auto-Monitor
 
 on:
   schedule:
-    - cron: "0 * * * *"
+    - cron: "*/30 * * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
+concurrency:
+  group: monitor-auto-run
+  cancel-in-progress: false
 
 jobs:
   check-portals:
