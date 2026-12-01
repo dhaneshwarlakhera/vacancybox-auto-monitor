@@ -764,6 +764,18 @@
   {"id": "niti_aayog", "name": "NITI Aayog Recruitment / Vacancy Circulars", "url": "https://www.niti.gov.in/work-niti/vacancy-circular", "official_site": "https://niti.gov.in/", "default_category_id": 2},
   {"id": "trai_india", "name": "TRAI (Telecom Regulatory Authority of India)", "url": "https://www.trai.gov.in/vacancies", "official_site": "https://www.trai.gov.in/", "default_category_id": 2},
   {"id": "lok_sabha", "name": "Lok Sabha Secretariat Recruitment (Digital Sansad)", "url": "https://sansad.in/ls/recruitment", "official_site": "https://sansad.in/ls", "default_category_id": 2},
-  {"id": "rajya_sabha", "name": "Rajya Sabha Secretariat Recruitment (Digital Sansad)", "url": "https://sansad.in/rs/secretariat/advertisements", "official_site": "https://sansad.in/rs", "default_category_id": 2}
+  {"id": "rajya_sabha", "name": "Rajya Sabha Secretariat Recruitment (Digital Sansad)", "url": "https://sansad.in/rs/secretariat/advertisements", "official_site": "https://sansad.in/rs", "default_category_id": 2},
+  {"id": "aiims_raebareli", "name": "AIIMS Raebareli Job Portal", "url": "https://www.recruitment.aiimsrbl.edu.in/", "official_site": "https://www.recruitment.aiimsrbl.edu.in/", "default_category_id": 2},
+  {"id": "aiims_rewari", "name": "AIIMS Rewari Non-Faculty Recruitment", "url": "https://aiimsrewari.edu.in/nonfaculty.html", "official_site": "https://aiimsrewari.edu.in/", "default_category_id": 2},
+  {"id": "aiims_madurai", "name": "AIIMS Madurai Vacancy Notices", "url": "https://aiimsmadurai.edu.in/vacancy-notices.php", "official_site": "https://aiimsmadurai.edu.in/", "default_category_id": 2},
+  {"id": "pmssy_aiims", "name": "PMSSY (All New AIIMS Vacancies Hub)", "url": "https://pmssy.mohfw.gov.in/index4.php?lang=1&level=0&linkid=76&lid=102", "official_site": "https://pmssy.mohfw.gov.in/", "default_category_id": 2},
+  {"id": "isro_nrsc", "name": "ISRO NRSC (National Remote Sensing Centre)", "url": "https://www.nrsc.gov.in/nrscnew/Career_ApplyOnline.php", "official_site": "https://www.nrsc.gov.in/", "default_category_id": 2},
+  {"id": "isro_sac", "name": "ISRO SAC (Space Applications Centre)", "url": "https://www.sac.gov.in/careers/?lang=en", "official_site": "https://www.sac.gov.in/", "default_category_id": 2},
+  {"id": "hp_high_court", "name": "High Court of Himachal Pradesh Recruitment", "url": "https://www.hphcrecruitment.in/", "official_site": "https://www.hphcrecruitment.in/", "default_category_id": 2},
+  {"id": "cg_police", "name": "Chhattisgarh Police Recruitment", "url": "https://cgpolice.gov.in/", "official_site": "https://cgpolice.gov.in/", "default_category_id": 2},
+  {"id": "rcf_kapurthala", "name": "RCF Kapurthala (Rail Coach Factory)", "url": "https://rcf.indianrailways.gov.in/", "official_site": "https://rcf.indianrailways.gov.in/", "default_category_id": 2},
+  {"id": "wbbpe", "name": "WBBPE (West Bengal Board of Primary Education)", "url": "https://www.wbbpeonline.com/", "official_site": "https://www.wbbpeonline.com/", "default_category_id": 2},
+  {"id": "mahatransco", "name": "MAHATRANSCO (Maharashtra State Electricity Transmission)", "url": "https://www.mahatransco.in/", "official_site": "https://www.mahatransco.in/", "default_category_id": 2},
+  {"id": "kptcl", "name": "KPTCL (Karnataka Power Transmission Corporation)", "url": "https://kptcl.karnataka.gov.in/", "official_site": "https://kptcl.karnataka.gov.in/", "default_category_id": 2}
 
 ]
