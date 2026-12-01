@@ -784,7 +784,77 @@
         "fff1f9c2934b4e92"
       ],
       "baselined_at": "2026-11-30T14:22:15Z"
+    },
+    "375": {
+      "title": "DU Non-Teaching Recruitment 2026 (Faculty of Technology)",
+      "advt_no": "R&P/327/2026",
+      "seen_fps": [
+        "05909e6c3250fff7",
+        "14be4d0974aab9bf",
+        "1695db296dcee5d8",
+        "1d4d5f0342e874ff",
+        "1ee26dd559bf0ec2",
+        "2012c4ef9f2dddb6",
+        "23366a0fd6bea6fb",
+        "2828391519316350",
+        "2b8e3e32ad2aec95",
+        "36e6a118fdbaea37",
+        "37c5fbb42eaed7ee",
+        "44a8e6a6768a73ce",
+        "44bc27a557ffe379",
+        "48051f4857f27b31",
+        "4999fa283927ca46",
+        "4a50d184a2a42945",
+        "57c9fbd237ac08e9",
+        "58b357e8e2bcc0a0",
+        "5f5d895b2ea6e8ed",
+        "66d13a2ca3dffd13",
+        "75724fb532dd40b2",
+        "760d1f13a8e806f3",
+        "7714b1c550fe9876",
+        "7d08628186d26cba",
+        "7d09a2739d8749e1",
+        "8dfe434c5f1e575c",
+        "941188a69c48580f",
+        "952b16732c9cacb7",
+        "97559ac94a55839a",
+        "a7ab5beff93db083",
+        "a828b4d16253c5c2",
+        "b2c79839f2310f4e",
+        "b8d8cb3c8de5722e",
+        "ba813ce25e1a4b0e",
+        "bbd26586d8303cac",
+        "be406f5aab69bd31",
+        "c1422633e78e4e3d",
+        "c32c57ed1102d0fc",
+        "da2112c9cc681581",
+        "e0e1238c13d8b1ea",
+        "e104b4f1cb7502ed",
+        "e3c121b7a787ca93",
+        "e855b4c0ae584775",
+        "eba68168512bb0d4",
+        "ec987b26ce376752",
+        "ece8918e2db26280",
+        "eeadaaeed163bac6",
+        "f66a921a960027cb"
+      ],
+      "baselined_at": "2026-12-01T16:22:23Z"
+    },
+    "368": {
+      "title": "CSIR-CMERI Security Assistant Recruitment 2026",
+      "advt_no": "CSIR-CMERI Advt. No. 02/2026",
+      "seen_fps": [
+        "3cec43fb80be8b73",
+        "984e0eafed07df92",
+        "b256237478b9d301",
+        "c189ed96f3eb5b36",
+        "cabff7aa7969c35c",
+        "d37fa3b7c01f6ea7",
+        "fb5ef88035e62c72",
+        "fd78513828d6522f"
+      ],
+      "baselined_at": "2026-12-01T16:22:23Z"
     }
   },
-  "last_run_utc": "2026-12-01T12:32:42Z"
+  "last_run_utc": "2026-12-01T16:22:23Z"
 }
