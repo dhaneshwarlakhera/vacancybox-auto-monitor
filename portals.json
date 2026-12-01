@@ -718,6 +718,18 @@
 {"name": "Application for Non-teaching posts at IISER Kolkata", "official_site": "https://apply.iiserkol.ac.in/", "url": "https://apply.iiserkol.ac.in/jobs/index.php", "verification": "official_search_listing", "id": "extra_apply_iiserkol_ac_in", "default_category_id": 2},
 {"name": "NCS|Gov Job Vacancies- Links to Recruitment Portals of various Ministries", "official_site": "https://ncs.gov.in/", "url": "https://www.ncs.gov.in/pages/govt-job-vacancies.aspx", "verification": "official_search_listing", "id": "extra_ncs_gov_in", "default_category_id": 2},
 {"name": "Recruitment, Steel Ministry", "official_site": "https://steel.gov.in/", "url": "https://steel.gov.in/vacancy-new", "verification": "official_search_listing", "id": "extra_steel_gov_in", "default_category_id": 2},
-{"name": "Recruitment | Salem District, Government of Tamil Nadu | India", "official_site": "https://salem.nic.in/", "url": "https://salem.nic.in/notice_category/recruitment/", "verification": "official_search_listing", "id": "extra_salem_nic_in", "default_category_id": 2}
+{"name": "Recruitment | Salem District, Government of Tamil Nadu | India", "official_site": "https://salem.nic.in/", "url": "https://salem.nic.in/notice_category/recruitment/", "verification": "official_search_listing", "id": "extra_salem_nic_in", "default_category_id": 2},
+  {"id": "itbp", "name": "ITBP (Indo-Tibetan Border Police)", "url": "https://recruitment.itbpolice.nic.in/", "official_site": "https://recruitment.itbpolice.nic.in/", "default_category_id": 2},
+  {"id": "assam_rifles", "name": "Assam Rifles Recruitment", "url": "https://www.assamrifles.gov.in/", "official_site": "https://www.assamrifles.gov.in/", "default_category_id": 2},
+  {"id": "ctet_cbse", "name": "CTET (Central Teacher Eligibility Test - CBSE)", "url": "https://ctet.nic.in/", "official_site": "https://ctet.nic.in/", "default_category_id": 7},
+  {"id": "awes_india", "name": "AWES (Army Public School Teacher Recruitment)", "url": "https://www.awesindia.com/", "official_site": "https://www.awesindia.com/", "default_category_id": 2},
+  {"id": "wbprb", "name": "WBPRB (West Bengal Police Recruitment Board)", "url": "https://prb.wb.gov.in/", "official_site": "https://prb.wb.gov.in/", "default_category_id": 2},
+  {"id": "kea_karnataka", "name": "KEA (Karnataka Examinations Authority)", "url": "https://cetonline.karnataka.gov.in/kea/indexnew", "official_site": "https://cetonline.karnataka.gov.in/kea/", "default_category_id": 2},
+  {"id": "tn_trb", "name": "TN TRB (Tamil Nadu Teachers Recruitment Board)", "url": "https://trb1.ucanapply.com/", "official_site": "https://trb1.ucanapply.com/", "default_category_id": 2},
+  {"id": "bceceb_bihar", "name": "BCECEB Bihar (Notice Board)", "url": "https://bceceboard.bihar.gov.in/NoticeBoard.php", "official_site": "https://bceceboard.bihar.gov.in/", "default_category_id": 2},
+  {"id": "nimhans", "name": "NIMHANS Bengaluru Recruitment", "url": "https://www.nimhans.ac.in/announcements/nimhans-recruitment-and-notifications-announcement", "official_site": "https://www.nimhans.ac.in/", "default_category_id": 2},
+  {"id": "tmc_actrec", "name": "Tata Memorial Centre (TMC / ACTREC)", "url": "https://tmc.gov.in/postmaster/Careers", "official_site": "https://tmc.gov.in/", "default_category_id": 2},
+  {"id": "icar_iari", "name": "ICAR-IARI Recruitment", "url": "https://iari.res.in/bms/announcements/jobs.php", "official_site": "https://www.iari.res.in/", "default_category_id": 2},
+  {"id": "dae_india", "name": "Department of Atomic Energy (DAE)", "url": "https://dae.gov.in/careers/", "official_site": "https://dae.gov.in/", "default_category_id": 2}
 
 ]
