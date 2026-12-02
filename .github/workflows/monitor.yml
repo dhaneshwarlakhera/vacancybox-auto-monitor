@@ -18,6 +18,16 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      - name: Checkout private config
+        uses: actions/checkout@v4
+        with:
+          repository: dhaneshwarlakhera/vacancybox-private-config
+          token: ${{ secrets.PORTALS_PAT }}
+          path: private-config
+
+      - name: Copy portals.json for runtime
+        run: cp private-config/portals.json portals.json
+        
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
@@ -37,6 +47,10 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python -u monitor.py
 
+      - name: Remove portals.json before git commit
+        if: always()
+        run: rm -rf portals.json private-config
+        
       - name: Save updated seen notices
         run: |
           git config user.name "VacancyBox Bot"
