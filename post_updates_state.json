@@ -856,7 +856,22 @@
         "fd78513828d6522f"
       ],
       "baselined_at": "2026-12-01T16:22:23Z"
+    },
+    "411": {
+      "title": "PSPCL Apprenticeship Lineman Recruitment 2026-27 (Advt 01_AppLM_2026_27) – Apply Online",
+      "advt_no": "01_AppLM_2026_27",
+      "seen_fps": [
+        "2f5af6e00b1092e3",
+        "415815e9778dcf76"
+      ],
+      "baselined_at": "2026-12-03T14:41:22Z"
+    },
+    "412": {
+      "title": "HPCL Officer Syllabus & Exam Pattern 2026-27 (Selection Methodology)",
+      "advt_no": "HPCL/OPEN/HR/1/2026-27",
+      "seen_fps": [],
+      "baselined_at": "2026-12-03T14:41:22Z"
     }
   },
-  "last_run_utc": "2026-12-03T10:56:14Z"
+  "last_run_utc": "2026-12-03T14:41:22Z"
 }
