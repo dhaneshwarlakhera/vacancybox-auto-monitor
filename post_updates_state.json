@@ -905,7 +905,46 @@
       "advt_no": "HPCL/OPEN/HR/1/2026-27",
       "seen_fps": [],
       "baselined_at": "2026-12-03T14:41:22Z"
+    },
+    "545": {
+      "title": "RBI Grade A Officer Recruitment 2026-27",
+      "advt_no": "RBISB/DA/03/2026-27",
+      "seen_fps": [
+        "507f72b18cb4a5b4",
+        "6633057a90c24726",
+        "6f102320e1012d3e",
+        "85dd083ed1550e68",
+        "a0152083b1596670",
+        "a92c773f7f2cbecf",
+        "f6a3fa9ec4846d27",
+        "f802d72490ca1433"
+      ],
+      "baselined_at": "2026-12-04T23:14:02Z"
+    },
+    "540": {
+      "title": "UP Police SI Recruitment 2026-27",
+      "advt_no": "PRPB-B (Sub Inspector Cadre) - 25 / 2026",
+      "seen_fps": [],
+      "baselined_at": "2026-12-04T23:14:02Z"
+    },
+    "532": {
+      "title": "CSIR-CECRI Apprentice Trainee Recruitment 2026",
+      "advt_no": "Notification No. APP-11/2026",
+      "seen_fps": [
+        "6137ce5b42ac0ff3"
+      ],
+      "baselined_at": "2026-12-04T23:14:02Z"
+    },
+    "529": {
+      "title": "IIT Bombay Part-Time Pre-Primary Teacher Recruitment 2026",
+      "advt_no": "M-9/2026-2027",
+      "seen_fps": [
+        "324b460a5daf96fa",
+        "7c4d06d357bfe2c7",
+        "969ccaac10a918f6"
+      ],
+      "baselined_at": "2026-12-04T23:14:02Z"
     }
   },
-  "last_run_utc": "2026-12-04T21:09:16Z"
+  "last_run_utc": "2026-12-04T23:14:03Z"
 }
