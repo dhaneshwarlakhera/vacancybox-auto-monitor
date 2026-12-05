@@ -436,10 +436,22 @@ def send_update_telegram(post: dict[str, Any], match: dict[str, Any]) -> bool:
 
     link = match["link"]
     advt_line = f"<b>Advt. No.:</b> <code>{html.escape(post['advt_clean'])}</code>\n" if post["advt_clean"] else ""
-    last_date_line = f"<b>Last Date:</b> {html.escape(post['last_date'])}\n" if post["last_date"] else ""
+    last_date_line = ""
+    old_date = parse_ddmmyyyy(post.get("last_date", ""))
+    date_match = re.search(
+        r"(?:last|closing) date[^.;\n]{0,50}?(?:extended|revised)\s+(?:to|till|until|up\s*to)\s*[:–-]?\s*(\d{1,2}[/.-]\d{1,2}[/.-]\d{4})\b",
+        link["text"], re.IGNORECASE,
+    )
+    new_date = parse_ddmmyyyy(date_match.group(1)) if date_match else None
+    if old_date and new_date and old_date != new_date:
+        last_date_line = f"📅 साइट पर दर्ज → नोटिस में नई तारीख: {old_date:%d/%m/%Y} → {new_date:%d/%m/%Y}\n"
+    elif new_date:
+        last_date_line = f"📅 नोटिस में अंतिम तारीख: {new_date:%d/%m/%Y}\n"
+    elif old_date:
+        last_date_line = f"📅 साइट पर दर्ज अंतिम तारीख: {old_date:%d/%m/%Y}\n"
 
     msg = (
-        f"{match['emoji']} <b>UPDATE ON EXISTING POST — {html.escape(match['update_type'])}</b>\n\n"
+        f"{match['emoji']} <b>{html.escape(match['update_type'])} · {html.escape(post.get('org_name') or 'VacancyBox')}</b>\n\n"
         f"<b>Live Post:</b> <a href=\"{html.escape(post['link'])}\">{html.escape(post['title'])}</a> "
         f"(ID #{post['post_id']})\n"
         f"{advt_line}"
