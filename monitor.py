@@ -945,6 +945,22 @@ def format_post_update_alert(
     return "\n".join(lines)
 
 
+def telegram_notice_heading(title: str, fallback: str) -> str:
+    text = title.lower()
+    rules = [
+        (r"(?:last|closing) date.{0,24}extend|extension of (?:the )?last date", "🟠 अंतिम तारीख बढ़ी"),
+        (r"corrigendum|addendum|amendment|errata", "📝 संशोधन"),
+        (r"admit card|hall ticket|call letter", "🎫 एडमिट कार्ड / कॉल लेटर"),
+        (r"answer key|response sheet", "🔑 उत्तर कुंजी"),
+        (r"result|merit list", "🏆 परिणाम / मेरिट सूची"),
+        (r"exam date|exam schedule", "📅 परीक्षा की तारीख"),
+    ]
+    for pattern, label in rules:
+        if re.search(pattern, text):
+            return label
+    return fallback
+
+
 def format_enriched_notice_card(
     idx: int,
     notice: dict[str, str],
@@ -953,7 +969,7 @@ def format_enriched_notice_card(
 ) -> str:
     url = html.escape(notice["url"])
     if not ai:
-        tag = classify_update_type(notice["title"], notice["url"])
+        tag = telegram_notice_heading(notice["title"], classify_update_type(notice["title"], notice["url"]))
         return (
             f"{idx}. <b>{html.escape(tag)}</b>\n"
             f"<b>{html.escape(notice['portal_name'])}</b> - "
@@ -962,6 +978,7 @@ def format_enriched_notice_card(
 
     raw_type = normalize_text(str(ai.get("alert_type", "Other"))).lower()
     tag = ALERT_TYPE_EMOJIS.get(raw_type, f"📢 {raw_type.upper()}")
+    tag = telegram_notice_heading(notice["title"], "🆕 नई भर्ती" if raw_type == "new vacancy" else tag)
     org = normalize_text(str(ai.get("organization") or notice["portal_name"]))
     post_name = normalize_text(str(ai.get("post_name") or notice["title"][:100]))
     advt_no = normalize_text(str(ai.get("advt_no") or "N/A"))
@@ -1135,7 +1152,7 @@ def main() -> int:
         if cards:
             header = (
                 f"🆕 <b>Vacancy Box AI Researcher: {card_idx} Fresh Notice(s) "
-                f"| {drafts_created} WP Draft(s) Ready</b>"
+                f"</b>"
             )
             send_chunked_telegram_cards(header, cards)
 
