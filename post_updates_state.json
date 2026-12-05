@@ -5,6 +5,7 @@
       "advt_no": "CRPD/SCO/2026-27/32",
       "seen_fps": [
         "0249e05c18c71d5b",
+        "0483f3e838cbe159",
         "05d5a9340929822a",
         "0d6977a1659dcf45",
         "10beb2991b37f882",
@@ -246,6 +247,7 @@
       "title": "SBI – Main Exam Result 2026",
       "advt_no": "CRPD/CR/SPLDRIVE/2026-27/16",
       "seen_fps": [
+        "0483f3e838cbe159",
         "05d5a9340929822a",
         "0d6977a1659dcf45",
         "10beb2991b37f882",
@@ -360,6 +362,7 @@
       "title": "SBI – List of Candidates Provisionally Selected 2026",
       "advt_no": "CRPD/SCO/2026-27/12",
       "seen_fps": [
+        "0483f3e838cbe159",
         "05d5a9340929822a",
         "0d6977a1659dcf45",
         "10beb2991b37f882",
@@ -477,6 +480,7 @@
       "title": "SBI – Download Online Written Examination Call Letter 2026",
       "advt_no": "",
       "seen_fps": [
+        "0483f3e838cbe159",
         "05d5a9340929822a",
         "0d6977a1659dcf45",
         "10beb2991b37f882",
@@ -595,6 +599,7 @@
       "title": "SBI – List of Candidates Provisionally Selected for Interview 2026",
       "advt_no": "CRPD/SCO/2026-27/03",
       "seen_fps": [
+        "0483f3e838cbe159",
         "05d5a9340929822a",
         "0d6977a1659dcf45",
         "10beb2991b37f882",
@@ -710,6 +715,7 @@
       "title": "SBI – Preliminary Examination Result 2026",
       "advt_no": "CRPD/PO/2026-27/09",
       "seen_fps": [
+        "0483f3e838cbe159",
         "05d5a9340929822a",
         "0d6977a1659dcf45",
         "10beb2991b37f882",
@@ -952,5 +958,5 @@
       "baselined_at": "2026-12-05T01:48:57Z"
     }
   },
-  "last_run_utc": "2026-12-05T13:27:40Z"
+  "last_run_utc": "2026-12-05T15:00:24Z"
 }
